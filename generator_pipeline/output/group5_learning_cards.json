@@ -1,0 +1,290 @@
+[
+  {
+    "block_id": 41,
+    "source": "Grade_7_Mathematics_Unit 1 Basic Concepts of Sets_1.1. Introduction to sets",
+    "content_index": 0,
+    "target_sub_subchapter": "1.1. Introduction to sets",
+    "cards": [
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "A **set** is a collection of **well-defined** objects.\n\n- The individual objects in a set are called **members** or **elements**.\n- Sets are denoted by capital letters like $A$, $B$, $C$.\n- Elements are enclosed in braces, e.g., $A = \\{a, e, i, o, u\\}$.\n- The symbol $\\in$ means \"is an element of\", e.g., $a \\in A$.\n- The symbol $\\notin$ means \"is not an element of\", e.g., $b \\notin A$."
+        }
+      },
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "**Key Properties of Sets:**\n- **No repetition:** Each element is listed only once. For example, $\\{1, 2, 2, 3\\}$ is the same as $\\{1, 2, 3\\}$.\n- **No order:** The order of elements does not matter. For example, $\\{1, 2, 3\\}$ is the same as $\\{3, 1, 2\\}$.\n- **Empty Set:** A set with no elements is called an **empty set** or **null set**, denoted by $\\emptyset$ or $\\{\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is a well-defined set?",
+          "correct_answer": "The collection of whole numbers less than 5.",
+          "options": [
+            "The collection of tall students in a class.",
+            "The collection of beautiful paintings in a museum.",
+            "The collection of whole numbers less than 5.",
+            "The collection of good football players."
+          ],
+          "explanation": "A set must be **well-defined**, meaning there is a clear rule to decide if an object belongs to it. \"Whole numbers less than 5\" is clear ($\\{0, 1, 2, 3, 4\\}$). The other options are subjective (e.g., \"tall\", \"beautiful\", \"good\")."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Given the set $A = \\{2, 4, 6, 8, 10\\}$, which of the following statements is **true**?",
+          "correct_answer": "$12 \\notin A$",
+          "options": [
+            "$3 \\in A$",
+            "$12 \\notin A$",
+            "$6 \\notin A$",
+            "$2 \\notin A$"
+          ],
+          "explanation": "The number $12$ is not listed as an element of set $A$, so the statement $12 \\notin A$ is true. The other statements are false because $3$ and $12$ are not in $A$, and $2$ is in $A$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $\\{1, 2, 3, 1\\}$ contains 4 elements.",
+          "correct_answer": "False",
+          "explanation": "In a set, **repetition of elements is ignored**. The set $\\{1, 2, 3, 1\\}$ is the same as $\\{1, 2, 3\\}$, which contains only 3 elements."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is an **empty set**?",
+          "correct_answer": "The set of natural numbers less than 1.",
+          "options": [
+            "The set of natural numbers less than 1.",
+            "The set of whole numbers less than 5.",
+            "The set of vowels in the English alphabet.",
+            "The set of rivers in Ethiopia."
+          ],
+          "explanation": "Natural numbers start from 1, so there are no natural numbers less than 1. Therefore, this set has no elements and is an empty set, denoted by $\\emptyset$ or $\\{\\}$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The collection of \"five most talented writers of Ethiopia\" is a set.",
+          "correct_answer": "False",
+          "explanation": "This collection is **not well-defined** because there is no objective rule to determine who is \"talented\". The definition of \"talented\" is subjective and varies from person to person."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "How many elements does the set $B = \\{1, 2, 4, 1\\}$ contain?",
+          "correct_answer": "3",
+          "options": [
+            "4",
+            "3",
+            "2",
+            "1"
+          ],
+          "explanation": "Repetition of elements in a set does not increase the number of elements. The set $B$ has the distinct elements $1$, $2$, and $4$, so it contains 3 elements."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The symbol $\\in$ is read as \"is an element of\".",
+          "correct_answer": "True",
+          "explanation": "The symbol $\\in$ is used to denote membership in a set. For example, if $A = \\{1, 2, 3\\}$, then $2 \\in A$ is read as \"2 is an element of set A\"."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "If $N = \\{2, 4, 6, 8, 10\\}$, which of the following is **false**?",
+          "correct_answer": "$3 \\in N$",
+          "options": [
+            "$6 \\in N$",
+            "$12 \\notin N$",
+            "$3 \\in N$",
+            "$2 \\in N$"
+          ],
+          "explanation": "The number $3$ is not an element of set $N$, so the statement $3 \\in N$ is false. The other statements are true because $6$ and $2$ are in $N$, and $12$ is not."
+        }
+      },
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "**How to Describe a Set:**\n- **Roster Form:** List all elements within braces, e.g., $A = \\{1, 2, 3, 4\\}$.\n- **Verbal Description:** Describe the elements in words, e.g., \"The set of natural numbers less than 5\".\n- **Set-Builder Form:** Use a rule to define the elements, e.g., $A = \\{x \\mid x \\in \\mathbb{N}, x < 5\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following represents the set of all vowels in the English alphabet?",
+          "correct_answer": "$\\{a, e, i, o, u\\}$",
+          "options": [
+            "$\\{a, e, i, o, u\\}$",
+            "$\\{a, b, c, d, e\\}$",
+            "$\\{1, 2, 3, 4, 5\\}$",
+            "$\\{v, o, w, e, l\\}$"
+          ],
+          "explanation": "The vowels in the English alphabet are a, e, i, o, and u. The correct set notation lists these elements within braces."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set of whole numbers less than 0 is an empty set.",
+          "correct_answer": "True",
+          "explanation": "Whole numbers are $\\{0, 1, 2, 3, \\dots\\}$. There are no whole numbers less than 0, so the set is empty, denoted by $\\emptyset$ or $\\{\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is **not** a set?",
+          "correct_answer": "The collection of intelligent students in your class.",
+          "options": [
+            "The collection of all whole numbers less than 4.",
+            "The collection of all natural numbers greater than 10.",
+            "The collection of intelligent students in your class.",
+            "The collection of months of the year which start with \"J\"."
+          ],
+          "explanation": "The collection of \"intelligent students\" is not well-defined because there is no objective rule to determine who is \"intelligent\". The other options have clear rules for membership."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The empty set is denoted by the symbol $\\emptyset$.",
+          "correct_answer": "True",
+          "explanation": "The symbol $\\emptyset$ is the standard notation for the empty set, which is a set that contains no elements. It can also be written as $\\{\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "If $A = \\{2, 2, 2, 2\\}$, how many elements does set $A$ contain?",
+          "correct_answer": "1",
+          "options": [
+            "4",
+            "2",
+            "1",
+            "0"
+          ],
+          "explanation": "Repetition of elements in a set is ignored. The set $A$ has only one distinct element, which is $2$. Therefore, it contains 1 element."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The order of elements in a set matters.",
+          "correct_answer": "False",
+          "explanation": "The order of elements in a set does not matter. For example, the set $\\{1, 2, 3\\}$ is the same as the set $\\{3, 2, 1\\}$. They contain exactly the same elements."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the correct way to write the set of natural numbers less than 5?",
+          "correct_answer": "$\\{1, 2, 3, 4\\}$",
+          "options": [
+            "$\\{1, 2, 3, 4\\}$",
+            "$\\{0, 1, 2, 3, 4\\}$",
+            "$\\{1, 2, 3, 4, 5\\}$",
+            "$\\{0, 1, 2, 3, 4, 5\\}$"
+          ],
+          "explanation": "Natural numbers start from 1. The natural numbers less than 5 are 1, 2, 3, and 4. Therefore, the set is $\\{1, 2, 3, 4\\}$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The collection of \"rivers in Ethiopia\" is a set.",
+          "correct_answer": "True",
+          "explanation": "This is a well-defined collection because there is a clear rule to determine if a river is in Ethiopia. Examples include the Abay River and the Baro River."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following statements is **true**?",
+          "correct_answer": "$3 \\in \\{1, 2, 3, 4\\}$",
+          "options": [
+            "$0 \\in \\{0.5, 1.2, 4, 10\\}$",
+            "$1 \\notin \\{1, 2, 5, 7\\}$",
+            "$10 \\in \\{0, 2, 4, \\dots\\}$",
+            "$3 \\in \\{1, 2, 3, 4\\}$"
+          ],
+          "explanation": "The number $3$ is an element of the set $\\{1, 2, 3, 4\\}$. The other statements are false because $0$ is not in the first set, $1$ is in the second set, and $10$ is not in the set of even numbers."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "A set is a collection of well-defined objects.",
+          "correct_answer": "True",
+          "explanation": "This is the formal definition of a set. The objects in a set must be clearly defined so that it is possible to determine whether a given object belongs to the set or not."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the set of whole numbers between 4 and 5?",
+          "correct_answer": "$\\emptyset$",
+          "options": [
+            "$\\{4, 5\\}$",
+            "$\\{4\\}$",
+            "$\\{5\\}$",
+            "$\\emptyset$"
+          ],
+          "explanation": "There are no whole numbers between 4 and 5. Therefore, the set is empty, denoted by $\\emptyset$ or $\\{\\}$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The symbol $\\notin$ means \"is an element of\".",
+          "correct_answer": "False",
+          "explanation": "The symbol $\\notin$ means \"is **not** an element of\". For example, if $A = \\{1, 2\\}$, then $3 \\notin A$ is read as \"3 is not an element of set A\"."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "If $A = \\{a, b, c\\}$, which of the following is **true**?",
+          "correct_answer": "$b \\in A$",
+          "options": [
+            "$d \\in A$",
+            "$a \\notin A$",
+            "$b \\in A$",
+            "$c \\notin A$"
+          ],
+          "explanation": "The element $b$ is listed in set $A$, so the statement $b \\in A$ is true. The other statements are false because $d$ is not in $A$, and $a$ and $c$ are in $A$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set of cats that can fly is an empty set.",
+          "correct_answer": "True",
+          "explanation": "There are no cats that can fly. Therefore, the collection of cats that can fly has no elements and is an empty set, denoted by $\\emptyset$ or $\\{\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is **not** an empty set?",
+          "correct_answer": "The set of rivers in Ethiopia.",
+          "options": [
+            "The set of natural numbers less than 1.",
+            "The set of whole numbers between 4 and 5.",
+            "The set of cats that can fly.",
+            "The set of rivers in Ethiopia."
+          ],
+          "explanation": "The set of rivers in Ethiopia is not empty because there are rivers like the Abay River and the Baro River. The other options describe collections with no elements."
+        }
+      }
+    ]
+  }
+]

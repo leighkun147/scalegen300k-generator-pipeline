@@ -1,0 +1,394 @@
+[
+  {
+    "block_id": 253,
+    "source": "Grade_9_Mathematics_Unit 1 FURTHER ON SETS_1.1 Sets and Elements",
+    "content_index": 0,
+    "target_sub_subchapter": "1.1 Sets and Elements",
+    "cards": [
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "A **set** is a collection of well-defined objects or elements.\n- **Well-defined** means that given any object, we can determine whether it belongs to the set or not.\n- For example, the set of students in your class is well-defined.\n- The collection of \"beautiful girls\" is **not** well-defined because \"beautiful\" is subjective."
+        }
+      },
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "Sets are usually denoted by **capital letters** (e.g., $A$, $B$, $C$).\nElements are represented by **small letters** (e.g., $a$, $b$, $c$).\n- The symbol $\\in$ means \"belongs to\" or \"is an element of\".\n- The symbol $\\notin$ means \"does not belong to\" or \"is not an element of\".\n- Example: If $A = \\{1, 2, 3\\}$, then $2 \\in A$ and $5 \\notin A$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is a well-defined set?",
+          "correct_answer": "A collection of all natural numbers less than 100.",
+          "options": [
+            "A collection of beautiful girls in your class.",
+            "A collection of efficient doctors in a hospital.",
+            "A collection of all natural numbers less than 100.",
+            "A collection of hardworking teachers in a school."
+          ],
+          "explanation": "A set is well-defined if we can clearly determine whether an object belongs to it or not. The collection of natural numbers less than 100 is $\\{1, 2, 3, \\dots, 99\\}$, which is clearly defined. The other options are subjective (beautiful, efficient, hardworking) and therefore not well-defined."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Let $A = \\{1, 2, 3, 4, 5, 6\\}$. Which of the following statements is true?",
+          "correct_answer": "$4 \\in A$",
+          "options": [
+            "$8 \\in A$",
+            "$0 \\in A$",
+            "$5 \\notin A$",
+            "$4 \\in A$"
+          ],
+          "explanation": "The set $A$ contains the elements $1, 2, 3, 4, 5,$ and $6$. Since $4$ is one of these elements, we write $4 \\in A$. The numbers $8$ and $0$ are not in the set, so $8 \\notin A$ and $0 \\notin A$. Also, $5$ is in the set, so $5 \\in A$, not $5 \\notin A$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The collection of all consonants of the English alphabet is a well-defined set.",
+          "correct_answer": "True",
+          "explanation": "The English alphabet has a fixed set of consonants: $B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z$. Since we can clearly determine if a letter is a consonant or not, this collection is well-defined."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The collection of kind students in your school is a well-defined set.",
+          "correct_answer": "False",
+          "explanation": "The term \"kind\" is subjective and not a precise criterion. Different people may have different opinions on who is \"kind,\" so we cannot clearly determine whether a student belongs to this collection or not. Therefore, it is not a well-defined set."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Consider $A$ as the set of vowel letters in the English alphabet. Which of the following is correct?",
+          "correct_answer": "$a \\in A$",
+          "options": [
+            "$b \\in A$",
+            "$e \\notin A$",
+            "$a \\in A$",
+            "$c \\in A$"
+          ],
+          "explanation": "The set of vowel letters is $A = \\{a, e, i, o, u\\}$. The letter $a$ is a vowel, so it is an element of the set, written as $a \\in A$. The letters $b$ and $c$ are consonants, so they are not in the set. The letter $e$ is a vowel, so $e \\in A$, not $e \\notin A$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "If $B$ is the set of positive even numbers, which of the following is true?",
+          "correct_answer": "$4 \\in B$",
+          "options": [
+            "$-2 \\in B$",
+            "$0 \\in B$",
+            "$4 \\in B$",
+            "$5 \\in B$"
+          ],
+          "explanation": "The set of positive even numbers is $B = \\{2, 4, 6, 8, \\dots\\}$. The number $4$ is a positive even number, so $4 \\in B$. The numbers $-2$ and $0$ are not positive, and $5$ is not even, so they are not elements of $B$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The collection of all boys in your class is a well-defined set.",
+          "correct_answer": "True",
+          "explanation": "The criterion for membership is clear: a student is either a boy or not. There is no ambiguity, so we can determine exactly who belongs to this collection. Therefore, it is a well-defined set."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Let $C = \\{1, 2, 3, 4, 5, 6\\}$. Insert the appropriate symbol: $7 \\_\\_\\_\\_ C$.",
+          "correct_answer": "$\\notin$",
+          "options": [
+            "$\\in$",
+            "$\\notin$",
+            "$=$",
+            "$\\neq$"
+          ],
+          "explanation": "The set $C$ contains the elements $1, 2, 3, 4, 5,$ and $6$. The number $7$ is not one of these elements, so $7$ does not belong to set $C$. Therefore, the correct symbol is $\\notin$, which reads as \"does not belong to\"."
+        }
+      }
+    ]
+  },
+  {
+    "block_id": 254,
+    "source": "Grade_9_Mathematics_Unit 1 FURTHER ON SETS_1.2 Set Description",
+    "content_index": 0,
+    "target_sub_subchapter": "1.2 Set Description",
+    "cards": [
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "**Set Description Methods**\nSets can be described in three main ways:\n- **Verbal Method (Statement Form):** Describing the elements in words. Example: The set of whole numbers greater than 1 and less than 20.\n- **Listing Method (Roster Method):**\n  - **Complete Listing:** All elements are listed within braces $\\{ \\}$. Example: $\\{2, 4, 6\\}$.\n  - **Partial Listing:** A few elements are listed, and an ellipsis ($\\dots$) indicates the pattern. Example: $\\{1, 2, 3, \\dots, 99\\}$.\n- **Set-Builder Method (Defining Property):** A variable represents the elements, and a condition they must satisfy is written after a vertical bar ($|$) or colon ($:$). Example: $\\{x \\mid x \\in \\mathbb{N} \\text{ and } x < 11\\}$."
+        }
+      },
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "**Standard Number Sets**\n- The set of **natural numbers** is denoted by $\\mathbb{N}$ and is defined as $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$.\n- The set of **whole numbers** is denoted by $\\mathbb{W}$ and is defined as $\\mathbb{W} = \\{0, 1, 2, 3, \\dots\\}$.\n- The set of **integers** is denoted by $\\mathbb{Z}$ and is defined as $\\mathbb{Z} = \\{\\dots, -3, -2, -1, 0, 1, 2, 3, \\dots\\}$."
+        }
+      },
+      {
+        "type": "theory_text",
+        "payload": {
+          "text": "**Set-Builder Notation**\nThe set-builder method describes a set by a property that its members must satisfy.\n- Write a representative variable, for example $x$, inside the set braces.\n- After a vertical line ($|$) or colon ($:$), write the condition that $x$ must satisfy.\n- Example: The set $\\{1, 2, 3, \\dots, 10\\}$ can be written as $\\{x \\mid x \\in \\mathbb{N} \\text{ and } x < 11\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the correct set-builder notation for the set $\\{2, 4, 6, 8\\}$?",
+          "correct_answer": "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even and } x \\le 8\\}$",
+          "options": [
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{W} \\text{ and } x \\le 8\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even and } x \\le 8\\}$",
+            "$\\{x \\mid x \\in \\mathbb{Z} \\text{ and } x \\text{ is even}\\}$"
+          ],
+          "explanation": "The set contains only positive even numbers up to 8. Therefore, $x$ must be a natural number ($x \\in \\mathbb{N}$), must be even, and must be less than or equal to 8. The other options either include numbers not in the set (like 0 or negative numbers) or do not have an upper bound."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which method of set description is being used in the following statement? \"The set of all natural numbers less than 100.\"",
+          "correct_answer": "Verbal Method",
+          "options": [
+            "Complete Listing Method",
+            "Verbal Method",
+            "Set-Builder Method",
+            "Partial Listing Method"
+          ],
+          "explanation": "The set is described using an ordinary English language statement, which is the definition of the verbal method (statement form)."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "What is the correct roster form for the set $A = \\{x \\mid x \\in \\mathbb{W} \\text{ and } x < 4\\}$?",
+          "correct_answer": "$A = \\{0, 1, 2, 3\\}$",
+          "options": [
+            "$A = \\{1, 2, 3\\}$",
+            "$A = \\{0, 1, 2, 3\\}$",
+            "$A = \\{1, 2, 3, 4\\}$",
+            "$A = \\{0, 1, 2, 3, 4\\}$"
+          ],
+          "explanation": "The set-builder notation states that $x$ is a whole number ($\\mathbb{W}$) and is less than 4. The whole numbers less than 4 are 0, 1, 2, and 3."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following sets is described using the partial listing method?",
+          "correct_answer": "$\\{1, 2, 3, \\dots, 99\\}$",
+          "options": [
+            "$\\{2, 4, 6, 8\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even}\\}$",
+            "$\\{1, 2, 3, \\dots, 99\\}$",
+            "The set of consonants in the English alphabet."
+          ],
+          "explanation": "The partial listing method is used when listing all elements is difficult. The set $\\{1, 2, 3, \\dots, 99\\}$ uses an ellipsis ($\\dots$) to indicate the pattern of elements continuing up to 99, which is the hallmark of the partial listing method."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is a prime number}\\}$ can be described using the complete listing method.",
+          "correct_answer": "False",
+          "explanation": "The set of prime numbers is an infinite set. Since it is impossible to list all elements, it cannot be described using the complete listing method. It would be described using the partial listing method or the set-builder method."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $\\{2, 4, 6, 8\\}$ can be written in set-builder notation as $\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even and } x \\le 8\\}$.",
+          "correct_answer": "True",
+          "explanation": "The set contains the positive even numbers 2, 4, 6, and 8. This is correctly expressed by stating that $x$ is a natural number, is even, and is less than or equal to 8."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "What is the set-builder notation for the set $C = \\{1, 4, 9, 16, 25\\}$?",
+          "correct_answer": "$\\{x^2 \\mid x \\in \\mathbb{N} \\text{ and } x \\le 5\\}$",
+          "options": [
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is odd}\\}$",
+            "$\\{x^2 \\mid x \\in \\mathbb{N} \\text{ and } x \\le 5\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\le 25\\}$",
+            "$\\{x \\mid x \\in \\mathbb{Z} \\text{ and } x \\text{ is a perfect square}\\}$"
+          ],
+          "explanation": "The elements of the set are the squares of the first five natural numbers: $1^2, 2^2, 3^2, 4^2, 5^2$. This is correctly represented by $\\{x^2 \\mid x \\in \\mathbb{N} \\text{ and } x \\le 5\\}$."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the correct verbal description for the set $B = \\{2, 3, 5, 7, 11, 13\\}$?",
+          "correct_answer": "The set of prime numbers less than 15.",
+          "options": [
+            "The set of all even numbers less than 15.",
+            "The set of prime numbers less than 15.",
+            "The set of odd numbers less than 14.",
+            "The set of natural numbers less than 14."
+          ],
+          "explanation": "Each number in the set (2, 3, 5, 7, 11, 13) is a prime number, and they are all less than 15. This is the most accurate and specific verbal description."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set of all whole numbers, $\\mathbb{W} = \\{0, 1, 2, 3, \\dots\\}$, is described using the complete listing method.",
+          "correct_answer": "False",
+          "explanation": "The complete listing method requires listing all elements of the set. Since the set of whole numbers is infinite, it is impossible to list all elements. The use of the ellipsis ($\\dots$) indicates that this is the partial listing method."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Given the set $D = \\{x \\mid x \\in \\mathbb{Z} \\text{ and } -2 < x \\le 3\\}$, what is its roster form?",
+          "correct_answer": "$D = \\{-1, 0, 1, 2, 3\\}$",
+          "options": [
+            "$D = \\{-1, 0, 1, 2, 3\\}$",
+            "$D = \\{-2, -1, 0, 1, 2, 3\\}$",
+            "$D = \\{0, 1, 2, 3\\}$",
+            "$D = \\{-1, 0, 1, 2\\}$"
+          ],
+          "explanation": "The condition states that $x$ is an integer ($\\mathbb{Z}$), is greater than -2, and is less than or equal to 3. The integers that satisfy this are -1, 0, 1, 2, and 3."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following sets is NOT well-defined?",
+          "correct_answer": "The collection of beautiful girls in a class.",
+          "options": [
+            "The set of all even numbers.",
+            "The set of all prime numbers.",
+            "The collection of beautiful girls in a class.",
+            "The set of all natural numbers less than 10."
+          ],
+          "explanation": "A set is well-defined if we can determine whether an object belongs to it or not. \"Beautiful\" is subjective and not a clear property, so it is not a well-defined set. The other options have clear, objective criteria for membership."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $A = \\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is a multiple of } 5\\}$ can be written using the complete listing method.",
+          "correct_answer": "False",
+          "explanation": "The set of multiples of 5 is an infinite set. Since it is impossible to list all elements, it cannot be described using the complete listing method. It would be described using the partial listing method or the set-builder method."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "What is the set-builder notation for the set $E = \\{4, 6, 8, 10, \\dots, 52\\}$?",
+          "correct_answer": "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even and } 4 \\le x \\le 52\\}$",
+          "options": [
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } 4 \\le x \\le 52\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is even and } 4 \\le x \\le 52\\}$",
+            "$\\{2x \\mid x \\in \\mathbb{N} \\text{ and } 2 \\le x \\le 26\\}$"
+          ],
+          "explanation": "The set contains even natural numbers starting from 4 and ending at 52. The set-builder notation must include all three conditions: $x$ is a natural number, $x$ is even, and $x$ is between 4 and 52 inclusive."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the correct roster form for the set $F = \\{x \\mid x \\in \\mathbb{N} \\text{ and } 5 < x < 10\\}$?",
+          "correct_answer": "$F = \\{6, 7, 8, 9\\}$",
+          "options": [
+            "$F = \\{5, 6, 7, 8, 9, 10\\}$",
+            "$F = \\{6, 7, 8, 9\\}$",
+            "$F = \\{6, 7, 8, 9, 10\\}$",
+            "$F = \\{5, 6, 7, 8, 9\\}$"
+          ],
+          "explanation": "The condition states that $x$ is a natural number ($\\mathbb{N}$), is strictly greater than 5, and is strictly less than 10. The natural numbers that satisfy this are 6, 7, 8, and 9."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $\\{x \\mid x \\in \\mathbb{W} \\text{ and } x \\text{ is odd}\\}$ is an example of a set described using the verbal method.",
+          "correct_answer": "False",
+          "explanation": "The set is described using a variable, a vertical bar, and a condition, which is the definition of the set-builder method (method of defining property), not the verbal method."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "What is the set-builder notation for the set $G = \\{1, 3, 5, \\dots\\}$?",
+          "correct_answer": "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is odd}\\}$",
+          "options": [
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is odd}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{Z} \\text{ and } x \\text{ is odd}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{W} \\text{ and } x \\text{ is odd}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x < 100\\}$"
+          ],
+          "explanation": "The set contains positive odd numbers starting from 1. Since it is an infinite set, $x$ must be a natural number ($\\mathbb{N}$) and must be odd. The other options either include non-positive numbers or have an incorrect upper bound."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the correct roster form for the set $H = \\{3x \\mid x \\in \\mathbb{W}\\}$?",
+          "correct_answer": "$H = \\{0, 3, 6, 9, \\dots\\}$",
+          "options": [
+            "$H = \\{0, 3, 6, 9, \\dots\\}$",
+            "$H = \\{3, 6, 9, 12, \\dots\\}$",
+            "$H = \\{1, 3, 5, 7, \\dots\\}$",
+            "$H = \\{0, 1, 2, 3, \\dots\\}$"
+          ],
+          "explanation": "The set-builder notation states that the elements are of the form $3x$, where $x$ is a whole number ($\\mathbb{W}$). The whole numbers are 0, 1, 2, 3, ..., so the elements of the set are $3(0), 3(1), 3(2), 3(3), \\dots$, which is $\\{0, 3, 6, 9, \\dots\\}$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is a factor of } 12\\}$ can be written in roster form as $\\{1, 2, 3, 4, 6, 12\\}$.",
+          "correct_answer": "True",
+          "explanation": "The factors of 12 are the natural numbers that divide 12 without a remainder. These are 1, 2, 3, 4, 6, and 12. Therefore, the roster form is correct."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "What is the set-builder notation for the set $I = \\{1, 4, 9, \\dots\\}$?",
+          "correct_answer": "$\\{x^2 \\mid x \\in \\mathbb{N}\\}$",
+          "options": [
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is odd}\\}$",
+            "$\\{x^2 \\mid x \\in \\mathbb{N}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is a perfect square}\\}$",
+            "$\\{x \\mid x \\in \\mathbb{W} \\text{ and } x \\text{ is a perfect square}\\}$"
+          ],
+          "explanation": "The set contains the squares of natural numbers: $1^2, 2^2, 3^2, \\dots$. This is most directly expressed as $\\{x^2 \\mid x \\in \\mathbb{N}\\}$. The other options are not as precise or are incorrect."
+        }
+      },
+      {
+        "type": "exercise_multiple_choice",
+        "payload": {
+          "question": "Which of the following is the correct roster form for the set $J = \\{x \\mid x \\in \\mathbb{Z} \\text{ and } x^2 = 9\\}$?",
+          "correct_answer": "$J = \\{-3, 3\\}$",
+          "options": [
+            "$J = \\{3\\}$",
+            "$J = \\{9\\}$",
+            "$J = \\{-3, 3\\}$",
+            "$J = \\{-9, 9\\}$"
+          ],
+          "explanation": "The condition states that $x$ is an integer ($\\mathbb{Z}$) and $x^2 = 9$. The integers that satisfy this are -3 and 3, because $(-3)^2 = 9$ and $(3)^2 = 9$."
+        }
+      },
+      {
+        "type": "exercise_true_false",
+        "payload": {
+          "statement": "The set $K = \\{x \\mid x \\in \\mathbb{N} \\text{ and } x \\text{ is a prime number less than } 20\\}$ can be written in roster form as $\\{2, 3, 5, 7, 11, 13, 17, 19\\}$.",
+          "correct_answer": "True",
+          "explanation": "The prime numbers less than 20 are 2, 3, 5, 7, 11, 13, 17, and 19. These are all natural numbers and are prime, so the roster form is correct."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "item_index": 2022,
+  "total": 2022,
+  "updated": 2022,
+  "cache_hit_sum": 5377.464704073522,
+  "cache_calls": 128,
+  "total_cost": 0.0,
+  "flagged": 5,
+  "last_updated": "2026-08-08 16:36:13",
+  "qa_passed": 2017,
+  "qa_total": 2022,
+  "qa_complete": true
+}
